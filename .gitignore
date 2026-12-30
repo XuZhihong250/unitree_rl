@@ -1,0 +1,9 @@
+.deps/
+.deps-linux/
+assets/H1/
+__pycache__/
+.pytest_cache/
+*.pyc
+logs/
+outputs/
+*.log
